@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v8.0": {
-      "GoLani_ModPack/1.0.0": {
+      "GoLani_ModPack/0.0.1": {
         "dependencies": {
           "MaterialSkin.2": "2.3.1",
           "SevenZipExtractor": "1.0.17",
@@ -475,7 +475,7 @@
     }
   },
   "libraries": {
-    "GoLani_ModPack/1.0.0": {
+    "GoLani_ModPack/0.0.1": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
